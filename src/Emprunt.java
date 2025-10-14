@@ -1,7 +1,7 @@
 public class Emprunt {
 
     private final String titre;
-    private final String date;
+    private String date;
 
     public Emprunt(String titre, String date) {
         this.titre = titre;
@@ -14,6 +14,10 @@ public class Emprunt {
 
     public String getDate() {
         return date;
+    }
+
+    public void setDate(String newDate) {
+        this.date = newDate;
     }
 
     @Override
